@@ -1,3 +1,5 @@
+### **Browse more useful projects at:** [bytegif.com](https://bytegif.com)
+
 # XFCE4 Desktop Hardware Brightness Controller
 
 A lightweight, minimal, and dependency-aware brightness panel utility designed specifically for **XFCE4** desktop users. This script interfaces directly with desktop monitors using hardware **DDC/CI** communication via `ddcutil`, providing a live percentage readout on your top bar and an interactive, clean GTK slider window upon clicking.
